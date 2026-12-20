@@ -1,0 +1,16 @@
+path,url,bytes,sha256
+data/raw/kd/kd.blocks,https://minelib.org/v1/data/kd.blocks,574152,9342ff9cac46d4239d1fc0ceb92b08443dbb21fec003d8d1035a58e1e21d1570
+data/raw/kd/kd.prec,https://minelib.org/v1/data/kd.prec,1237278,c0b2a0bddb82dbaebbc9e61af777c53749ce932d6d14ef6e91d4229337a4ad13
+data/raw/kd/kd.upit,https://minelib.org/v1/data/kd.upit,201078,bb6ff82f39b0a1c0231d9b21acef82d15798dd818a8b455ede2f62b0647ab19c
+data/raw/newman1/newman1.blocks,https://minelib.org/v1/data/newman1.blocks,65039,e00e193d0bf4f4ec8de4f14ee0fd95e64bd9d894788cbf594606d16c7b471555
+data/raw/newman1/newman1.prec,https://minelib.org/v1/data/newman1.prec,21996,5a2aaa53b8c7843de643ab0f1280b524b047f86aa7c907eae657909116f05942
+data/raw/newman1/newman1.upit,https://minelib.org/v1/data/newman1.upit,14991,ba49aee15b8869b05dd46adc9ec266a0161a186e5bcb4e2951b6c5833bd3fe86
+data/reference/kd_upit.sol,https://minelib.org/v1/sols/kd_upit.sol,63206,28d36980cf53cf1815dbdf18139e09950f9d186a0ed2635d093f75f191a0b63c
+data/reference/newman1_upit.sol,https://minelib.org/v1/sols/newman1_upit.sol,4187,673c36f72fe7dad35394d675799d173a6f2f6ba54d7dafdf855da7151c55eb10
+docs/minelib_format.pdf,https://minelib.org/v1/minelib_format.pdf,103999,887e39fe1a45e95c0547d349c30e1df7ec7bfc0e77b2a812c4e820006b859ac8
+optional/marvin/marvin.blocks,https://minelib.org/v1/data/marvin.blocks,1830477,3d83fa827faf90ec5e71dd8b0d83ec4928052e1881a00f78d3eadbe64dd83538
+optional/marvin/marvin.prec,https://minelib.org/v1/data/marvin.prec,4229946,40798a8950101c3af399b4fcd92d7ebb3872604a973f30d28d9939524ff2291f
+optional/marvin/marvin.upit,https://minelib.org/v1/data/marvin.upit,963361,bbcaf696a753807d315786ff33abe4d2719a518b48f5e24843ffe1ec7de91a2f
+optional/marvin/marvin_upit.sol,https://minelib.org/v1/sols/marvin_upit.sol,50874,5c608127c1ca29b7cc3bf128aa9dc8fc48b9a1b0ef9a478597c08220f9cfd0c6
+optional/scheduling/kd.cpit,https://minelib.org/v1/data/kd.cpit,280430,b29fd925dafc445be40a8b6a8903641830fad66eb5da62a17925d89b8959af2b
+optional/scheduling/kd_cpit_gmunoz120723.sol,https://minelib.org/v1/sols/kd_cpit_gmunoz120723.sol,221208,923c2855cd09bef1b93533a6f2cf0ea0df6d0152b902bd34a5bec9cc800dd659
